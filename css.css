@@ -1,0 +1,50 @@
+/* css selectors */
+
+/* element selector */
+h1{
+    color:coral
+}
+/* class selector */
+.paragraph{
+    color:indianred
+}
+/* id selector */
+#head{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    color:greenyellow
+}
+
+/* universal selector */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* pseudo-class selector */
+a:hover{
+    color:blue
+}
+
+/* pseudo-element selector */
+p::first-line{
+    font-weight: bold;
+    font-size: 1.2cm;
+}
+
+/* combinator selectors */
+h1 + p{
+    color: blue
+}
+
+/* attritube selector */
+a[href]{
+    color:blue
+}
+
+/* group selector */
+h1, h2, h3{
+    color:green
+}
+

@@ -1,0 +1,18 @@
+## Selectors
+*{} = Universival or Global Selectors
+element{} = Element selctor e.g body{} 
+.{} = Class selector e.g .box{}
+#{} = id selector e.g #cube{}
+
+## Declarations
+Color: blue, RGB, HXL, Code
+
+Background: color image repeat position attachment
+
+Border: color width side style radius 
+
+Margin/Padding: width 
+
+list-stye: none circle decimal inside armenian 
+
+display: none block inline_block flex 

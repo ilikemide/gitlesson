@@ -1,0 +1,28 @@
+TAGS
+!doctype = this is used for the browser to know that this is an HTML document
+<html> = this is the root element of an HTML page
+<head> = this is the element that contains meta information about the document
+<title> = this is the element that defines the title of the document
+<body> = this is the element that contains the content of the document
+heading <h1-h6> = these are the elements that define headings in the document
+paragraph <p> = this is the element that defines a paragraph in the document
+break <br> = this is the element that defines a line break in the document
+anchor <a> = this is the element that defines a hyperlink in the document
+image <img> = this is the element that defines an image in the document
+
+
+CONTAINER ELEMENTS
+<div> = this is the element that defines a division or a section in the document
+<article> = this is the element that defines an article in the document
+<aside> = this is the element that defines content that is tangentially related to the content around it
+<details> = this is the element that defines a details element
+<figcaption> = this is the element that defines a caption for a figure
+<figure> = this is the element that defines a figure in the document
+<footer> = this is the element that defines a footer for a section or page
+<header> = this is the element that defines a header for a section or page
+<main> = this is the element that defines the main content of the document
+<mark> = this is the element that defines marked or highlighted text
+<nav> = this is the element that defines a set of navigation links
+<section> = this is the element that defines a section in the document
+<summary> = this is the element that defines a summary for a <details> element
+<time> = this is the element that defines a date or time

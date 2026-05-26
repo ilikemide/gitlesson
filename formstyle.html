@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="formstyle.css">
+ </head>
+
+<body>
+    <form action="">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password">
+        <br><br>
+
+        <label for="country">Country:</label>
+        <select id="country" name="country">
+            <option value="us">United States</option>
+            <option value="ca">Canada</option>
+            <option value="uk">United Kingdom</option>
+        </select><br><br>
+
+        <input type="submit" value="submit">
+    </form>
+
+
+    <!-- web layout -->
+    <div class="lay">
+        <h4>Web Layout</h4>
+    </div>
+
+    <!-- header -->
+    <header>
+        <h1>My Website</h1>
+        <p>Welcome to my website!</p>
+    </header>
+
+    <!-- navigation -->
+    <div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <!-- <div style="display: flex; flex-wrap: wrap;">
+        <div style="flex: 1; min-width: 200px;">Hello</div>
+        <div style="flex: 3; max-width: 300px;">How are you</div>
+    </div> -->
+    <!-- content container -->
+    <div class="container">
+        <div class="sidebar">
+            <h2>Content Section</h2>
+            <p>This is the main content area of the website.</p>
+            <div class="fakeimg" style="height:200px;background:#ddd;">Image</div>
+            <p>More content can go here.</p>
+            <h3>Subheading</h3>
+            <p>Additional content under the subheading.</p>
+            <div class="fakeimg" style="height:60px; background:#ddd;">Image</div>
+            <div class="fakeimg" style="height:60px; background:#ddd;">Image</div>
+            <div class="fakeimg" style="height:60px; background:#ddd;">Image</div>
+        </div>
+
+        <div class="main">
+            <h2>TITLE Heading</h2>
+            <h5>Description, oct 2023</h5>
+            <div class="fakeimg" style="height: 200px; background: #aaa;">Image</div>
+            <p>Some text...</p>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ex quam praesentium, quaerat obcaecati sint
+                voluptatibus nobis? Molestiae libero, labore doloremque aliquid corrupti eveniet necessitatibus ullam
+                sequi ad magnam, iusto atque!</p>
+            <br>
+
+            <h2>TITLE Heading</h2>
+            <h5>Description, oct 2023</h5>
+            <div class="fakeimg" style="height: 200px; background: #aaa;">Image</div>
+            <p>Some text...</p>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ex quam praesentium, quaerat obcaecati sint
+                voluptatibus nobis? Molestiae libero, labore doloremque aliquid corrupti eveniet necessitatibus ullam
+                sequi ad magnam, iusto atque!</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2023 My Website. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>

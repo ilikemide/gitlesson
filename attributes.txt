@@ -1,0 +1,7 @@
+ATTRIBUTES
+html = doctype uses this (!Doctype)
+lang="" = to specify the language of the document (elements containing text)
+href="" = to specify the URL of the page the link goes to (<a> or <links>)
+target="" = to specify where to open the linked document (<a> or <links>)
+src="" = to specify the URL of the image (<img>)
+alt="" = to specify an alternate text for an image (<img>)

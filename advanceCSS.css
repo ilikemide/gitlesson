@@ -1,0 +1,144 @@
+body {
+    margin: 0;
+    font-family: 'Tangerine', serif;
+    font-size: larger;
+    text-shadow: 4px 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+/* advance-background */
+.advance-background {
+    background-image: url(data:image/jpeg;base64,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);
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 2em;
+    font-weight: bold;
+}
+
+/* gradient=background */
+.gradient-background {
+    background: linear-gradient(135deg, #862108, #feb47b);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 2em;
+    font-weight: bold;
+}
+
+/* radical background */
+.radical-background {
+    background: radial-gradient(circle, #862108, #feb47b);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 2em;
+    font-weight: bold;
+}
+
+/* conic background */
+.conic-background {
+    background: conic-gradient(#862108, #feb47b);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 2em;
+    font-weight: bold;
+}
+
+/* transition and animation */
+.transition-animation {
+    background: linear-gradient(135deg, #862108, #feb47b);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 2em;
+    font-weight: bold;
+    transition: background 0.5s ease;
+}
+
+.transition-animation:hover {
+    background: linear-gradient(135deg, #feb47b, #862108);
+}
+
+/* transform */
+.transform {
+    background: linear-gradient(135deg, #862108, #feb47b);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 2em;
+    font-weight: bold;
+    transition: transform 0.5s ease;
+}
+
+.transform:hover {
+    transform: rotate(-10deg) scale(1.1)
+}
+
+/* animation */
+.animation {
+    background: linear-gradient(135deg, #862108, #feb47b);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 2em;
+    font-weight: bold;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.1);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* Media Queries Landscape */
+.media-queries {
+    background: linear-gradient(135deg, #221b19, #feb47b);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgb(70, 2, 2);
+    font-size: 2em;
+    font-weight: bold;
+}
+
+
+/* Media Queries Potrait*/
+@media (max-width: 600px) {
+    .media-queries {
+        background: linear-gradient(135deg, #862108, #feb47b);
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-size: 1.5em;
+        font-weight: bold;
+    }
+}

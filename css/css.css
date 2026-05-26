@@ -1,0 +1,12 @@
+/* id-selector */
+#head{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    color: black;
+}
+/* Universal selector */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}

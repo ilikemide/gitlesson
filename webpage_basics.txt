@@ -1,0 +1,1 @@
+navbar li{4 main border attributes}
